@@ -1,0 +1,11 @@
+# Railway config — https://docs.railway.app/reference/config-as-code
+# Use for the BACKEND service (create frontend as a separate static service)
+
+[build]
+builder = "NIXPACKS"
+buildCommand = "npm install"
+
+[deploy]
+startCommand = "npm start"
+healthcheckPath = "/api/health"
+restartPolicyType = "ON_FAILURE"

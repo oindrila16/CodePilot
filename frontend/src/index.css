@@ -1,0 +1,100 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+
+  --bg: #f4f4f5;
+  --surface: #ffffff;
+  --surface-muted: #fafafa;
+  --border: #e4e4e7;
+  --border-strong: #d4d4d8;
+  --text: #18181b;
+  --text-muted: #71717a;
+  --text-soft: #a1a1aa;
+  --accent: #18181b;
+  --accent-hover: #3f3f46;
+  --btn-on-accent: #ffffff;
+  --error: #b91c1c;
+  --success: #52525b;
+  --terminal-bg: #f4f4f5;
+  --terminal-text: #3f3f46;
+  --terminal-error-bg: #fef2f2;
+  --focus-ring: rgba(24, 24, 27, 0.06);
+  --spinner-track: rgba(24, 24, 27, 0.12);
+  --spinner-head: #18181b;
+  --spinner-on-accent-track: rgba(255, 255, 255, 0.3);
+  --spinner-on-accent-head: #ffffff;
+  --auth-gradient-a: #ffffff;
+  --auth-gradient-b: #ececee;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.06);
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Consolas', monospace;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #09090b;
+  --surface: #18181b;
+  --surface-muted: #27272a;
+  --border: #3f3f46;
+  --border-strong: #52525b;
+  --text: #fafafa;
+  --text-muted: #a1a1aa;
+  --text-soft: #71717a;
+  --accent: #fafafa;
+  --accent-hover: #e4e4e7;
+  --btn-on-accent: #18181b;
+  --error: #f87171;
+  --success: #a1a1aa;
+  --terminal-bg: #0c0c0e;
+  --terminal-text: #d4d4d8;
+  --terminal-error-bg: #1a1212;
+  --focus-ring: rgba(250, 250, 250, 0.08);
+  --spinner-track: rgba(250, 250, 250, 0.15);
+  --spinner-head: #fafafa;
+  --spinner-on-accent-track: rgba(24, 24, 27, 0.35);
+  --spinner-on-accent-head: #18181b;
+  --auth-gradient-a: #27272a;
+  --auth-gradient-b: #18181b;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.45);
+}
+
+html {
+  height: auto;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  height: auto;
+  overflow-x: hidden;
+  overflow-y: auto;
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  height: auto;
+}

@@ -1,0 +1,30 @@
+{
+  "name": "online-code-editor-backend",
+  "version": "1.0.0",
+  "description": "Backend API for online-code-editor",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "docker:build": "npm run docker:build:python && npm run docker:build:java",
+    "docker:build:python": "docker build -t online-code-editor-python:latest ./docker/python-runner",
+    "docker:build:java": "docker build -t online-code-editor-java:latest ./docker/java-runner"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongodb": "^7.2.0",
+    "socket.io": "^4.8.3"
+  }
+}
